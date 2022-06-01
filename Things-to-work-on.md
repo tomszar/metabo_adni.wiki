@@ -1,0 +1,1 @@
+- Create a simple workflow with only the main files. The LOD and QC data for the p180 will only add little value.
